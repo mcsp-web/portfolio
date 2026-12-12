@@ -1,0 +1,30 @@
+{
+ "stats": [
+  {"value": "68", "label": "automated tests"},
+  {"value": "3", "label": "languages (EN, HT, FR)"},
+  {"value": "0", "label": "floats used for money"}
+ ],
+ "groups": [
+  {"name": "Buyers", "features": [
+   {"name": "Browse products from active stores"},
+   {"name": "One-store basket and checkout"},
+   {"name": "Card payment in the buyer's currency with a locked exchange rate"},
+   {"name": "QR receipt link to send the recipient by WhatsApp"}
+  ]},
+  {"name": "Stores", "features": [
+   {"name": "Store invitations and self-applied stores awaiting approval"},
+   {"name": "Product catalogue priced in US dollars"},
+   {"name": "Order flow: accept, out for delivery, delivered"},
+   {"name": "Delivery confirmed by scanning the QR receipt and PIN"},
+   {"name": "Store staff and delivery roles"},
+   {"name": "Bank details set by the store owner, encrypted at rest"}
+  ]},
+  {"name": "Admin and money", "features": [
+   {"name": "Double-entry ledger in cents for sales, fees, commission and refunds"},
+   {"name": "Commission by store tier, buyer service fee and delivery fee"},
+   {"name": "Payouts after a return window with a held reserve"},
+   {"name": "Full refunds through Stripe that reverse the ledger"},
+   {"name": "Fees and profit report by day, week or month, with CSV export"}
+  ]}
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "stats": [
+  {"value": "489", "label": "automated tests"},
+  {"value": "3", "label": "languages (EN, ES, FR)"},
+  {"value": "4", "label": "roles: platform, manager, guard, resident"}
+ ],
+ "groups": [
+  {"name": "Gate and passes", "features": [
+   {"name": "Visitor QR passes sent by WhatsApp or email"},
+   {"name": "Weekly schedules on passes for staff, nannies and gardeners"},
+   {"name": "Permanent passes for family and regulars"},
+   {"name": "Residents' existing barcodes, cards and car stickers registered and scannable"},
+   {"name": "Personal QR code that renews every 30 seconds; two gates can't admit the same code"},
+   {"name": "Printed QR cards with photo for people without a phone, with print orders"},
+   {"name": "Ban and watch list by name, ID number or plate"},
+   {"name": "Offline gate mode on the guard's phone"},
+   {"name": "Entry, exit and refusal log with CSV export"}
+  ]},
+  {"name": "Residents and managers", "features": [
+   {"name": "Resident import from Excel or CSV in English, Spanish or French headers"},
+   {"name": "Homes, household members, vehicles and resident photos"},
+   {"name": "Arrival and package alerts by web push, with package photos"},
+   {"name": "Package scanning at a computer or phone, with optional AI label reading"},
+   {"name": "Polls and notices to residents"},
+   {"name": "Office mode with reception screen and office wording"},
+   {"name": "Several managers per community, invites and profiles switched in two taps"}
+  ]},
+  {"name": "Guard Ops", "features": [
+   {"name": "Shift times and guard rota with rotations and one-day changes"},
+   {"name": "Time off, availability, swaps and give-aways"},
+   {"name": "Hours and payroll, and on-screen shift reports with the community's logo"},
+   {"name": "Company board for security companies across sites"}
+  ]},
+  {"name": "Add-ons and integrations", "features": [
+   {"name": "Video intercom calls"},
+   {"name": "Gate and door relays"},
+   {"name": "Mia, an AI assistant for managers and residents that passes requests to support"},
+   {"name": "Gate-installer directory with visits, tests and sign-off"}
+  ]},
+  {"name": "Platform and billing", "features": [
+   {"name": "Self-serve sign-up with a free trial, no card needed"},
+   {"name": "Stripe subscriptions with plans by region, size and add-on"},
+   {"name": "Gate paused when a plan lapses; managers keep Billing and Settings"},
+   {"name": "Platform admin with mandatory authenticator codes and recovery codes"},
+   {"name": "Support desk and per-community feature switches"},
+   {"name": "Installable app that refreshes itself after each deploy"}
+  ]}
+ ]
+}

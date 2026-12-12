@@ -92,6 +92,8 @@ websites; project client labels stay generic until a client agrees to be named.
 - 2026-11-03 — Gym demo shown as "Gym Nutrition"; the gym's brand isn't used.
 - 2026-11-03 — Repos left out: cehaiti (stub), smileclinic (replaced by sc1), booking-test and
   app-template (internal).
+- 2026-12-12 — Pre-launch ventures and client apps without a picked brand are shown under a generic title
+  ("B2B sourcing platform", "Diaspora marketplace for Haiti") until the name is final and the client agrees.
 - 2026-11-04 — Feature lists: headline highlights stay short; the full inventory sits in a collapsed,
   grouped section. Only features present in code are listed (nothing planned or spec-only).
 - 2026-11-04 — Contact form allowed for normal visitors only; marketplace visitors get the
@@ -140,3 +142,9 @@ websites; project client labels stay generic until a client agrees to be named.
 - 2026-11-10 — README rewritten as a public showcase with five screenshots in `docs/screenshots/`
   (taken from a local SQLite copy with seeded data), so the repo can be made public for job
   applications. Docs only. 49 tests passing; gitleaks scan of the full history clean.
+- 2026-12-12 — Three projects added (seeder entries, feature lists, four new technologies: Flask,
+  Shelly smart relays, Stripe FX Quotes, Claude web search & fetch tools): **Vizipas** (mcsp-web/pureops-access,
+  live at vizipas.com), **B2B sourcing platform** (mcsp-web/lots, client named generically) and **Diaspora
+  marketplace for Haiti** (mcsp-web/goodstransfer, brand not picked so no name shown). No screenshots or
+  preview cards yet. Repos left out: pureops-register and pureops-bug-reports (empty), booking-test.
+  49 tests passing; seeder checked on a fresh SQLite copy (16 projects).

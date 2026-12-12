@@ -3,6 +3,8 @@
 Derived from CANON.md. What's left, newest decisions first.
 
 ## Now (James)
+- [ ] After deploy: run `php artisan db:seed --class=PortfolioSeeder --force` in the Coolify terminal to add Vizipas, the sourcing platform and the diaspora marketplace
+- [ ] Screenshots for the three new projects (Admin → project → Screenshots), demo data only
 - [ ] AskDoc Lite's "Link it publicly" stays off while the demo is private (MCSP site decision: shared by direct link only); tick it only if the demo goes public
 - [ ] Bank-statement tool: remove "currency conversion" from its summary/highlights (not switched on in the tool)
 - [ ] Gmail filter so `[Portfolio]` enquiries land in Primary, not Updates (optional)
@@ -32,6 +34,7 @@ Derived from CANON.md. What's left, newest decisions first.
 - [x] Persistent volume `portfolio-uploads` mounted at `storage/app/public`; survival across redeploy verified
 - [x] AskDoc Lite project added; AskDoc renamed AskDoc RAG (big brother), guarded migration
 - [x] Admin menu fits one line on phones
+- [x] Vizipas, B2B sourcing platform and diaspora marketplace added (2026-12-12)
 
 ## Pending manual steps
-- None. Migrations run on deploy; the AskDoc Lite seeder run is done.
+- Run the PortfolioSeeder once after the 2026-12-12 deploy (no migration in this change).

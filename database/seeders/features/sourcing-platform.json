@@ -1,0 +1,35 @@
+{
+ "stats": [
+  {"value": "144", "label": "automated tests"},
+  {"value": "4", "label": "languages (EN, ES, FR, HT)"},
+  {"value": "64", "label": "countries in supplier search"}
+ ],
+ "groups": [
+  {"name": "Buyers", "features": [
+   {"name": "Describe a need in plain words; AI drafts the specification"},
+   {"name": "AI check for missing details before the request is sent"},
+   {"name": "Side-by-side quotes on delivered cost, minimum order, setup fees, shipping and lead time"},
+   {"name": "Each figure marked supplier-stated or estimated"},
+   {"name": "Deadline check and badges on the comparison"},
+   {"name": "Choose a supplier or hand the request to the sourcing team"},
+   {"name": "Live status updates and email notices"}
+  ]},
+  {"name": "Suppliers", "features": [
+   {"name": "Quote through a private link, no account needed"},
+   {"name": "Quotes collected against the same specification"}
+  ]},
+  {"name": "Sourcing team", "features": [
+   {"name": "Team workspace with request pipeline"},
+   {"name": "AI supplier search across 64 countries, with suggested countries"},
+   {"name": "AI reading of quotes received as text"},
+   {"name": "Team quote entry and internal notes hidden from buyers"},
+   {"name": "People management with fine-grained privileges"},
+   {"name": "Pilot tools: demo data, test checklist and in-app problem reports"}
+  ]},
+  {"name": "Accounts", "features": [
+   {"name": "Email and password sign-in with single-use password links"},
+   {"name": "Optional authenticator two-step with recovery codes"},
+   {"name": "Interface language from the account, session or browser"}
+  ]}
+ ]
+}
